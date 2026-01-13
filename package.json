@@ -1,0 +1,12 @@
+{
+  "name": "realise-club",
+  "version": "1.0.0",
+  "description": "Realise.club - Unlock Your Savings Potential",
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx serve ."
+  },
+  "keywords": ["fintech", "savings", "deals", "travel", "investments"],
+  "author": "Realise.club",
+  "license": "MIT"
+}
